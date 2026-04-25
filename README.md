@@ -16,6 +16,10 @@ Bu proje, akademik makaleler arasındaki ilişkileri grafik veri yapısı kullan
 - Windows Forms
 - Veri Yapıları
 
+ ## Veri Kaynağı
+
+Projede JSON formatında akademik makale verileri kullanılmıştır.
+
 ## Geliştiriciler
 
 Bu proje iki kişilik ekip çalışması olarak geliştirilmiştir.
